@@ -1,0 +1,21 @@
+
+spring:
+  application:
+    name: loan-document-mcp-server
+
+  ai:
+    mcp:
+      server:
+        protocol: MODERN
+        modern:
+          mcp-endpoint: /mcp
+
+  datasource:
+    url: jdbc:postgresql://localhost:5434/spring_ai_lab
+    username: postgres
+    password: myDbPassword
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
